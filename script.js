@@ -89,6 +89,13 @@ const myTabData = [
             <h3>Contact Tab</h3>
             <p>Get in touch with us.</p>
         `
+    },
+    {
+        title: "Test",
+        content: `
+            <h3>Test Tab</h3>
+            <p>This is just for test purpose.</p>
+        `
     }
 ];
 
