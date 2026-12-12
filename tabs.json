@@ -1,0 +1,30 @@
+
+{
+    "tabs": [
+        {
+            "id": "home",
+            "title": "Home",
+            "content": "<h2>Welcome Home</h2><p>This is the home tab. Welcome to your reusable tabs project!</p>"
+        },
+        {
+            "id": "about",
+            "title": "About",
+            "content": "<h2>About Us</h2><p>This section contains information about your project.</p>"
+        },
+        {
+            "id": "services",
+            "title": "Services",
+            "content": "<h2>Our Services</h2><p>Here you can display all your available services.</p>"
+        },
+        {
+            "id": "products",
+            "title": "Products",
+            "content": "<h2>Our Products</h2><p>Display your products and descriptions here.</p>"
+        },
+        {
+            "id": "contact",
+            "title": "Contact",
+            "content": "<h2>Contact Us</h2><p>Feel free to get in touch with us.</p>"
+        }
+    ]
+}
