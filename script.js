@@ -1,39 +1,96 @@
-// Declare the counter
-let count = 0;
+// Reusable Tabs Function
+function createTabs(containerId, tabs) {
 
-// Function to display the counter
-function updateCount() {
-  document.getElementById("count").innerHTML = count;
+    const container = document.getElementById(containerId);
+
+    if (!container) {
+        console.error(`Container "${containerId}" not found.`);
+        return;
+    }
+
+    // Create navigation
+    const tabNavigation = document.createElement("div");
+    tabNavigation.className = "tabs";
+
+    // Create content wrapper
+    const tabContentWrapper = document.createElement("div");
+
+    tabs.forEach((tab, index) => {
+
+        // Create button
+        const button = document.createElement("button");
+
+        button.className = `tab-button ${index === 0 ? "active" : ""}`;
+        button.textContent = tab.title;
+        button.type = "button";
+
+        // Create content
+        const content = document.createElement("div");
+
+        content.className = `tab-content ${index === 0 ? "active" : ""}`;
+        content.innerHTML = tab.content;
+
+        // Click event
+        button.addEventListener("click", () => {
+
+            // Remove active classes
+            tabNavigation.querySelectorAll(".tab-button")
+                .forEach(btn => btn.classList.remove("active"));
+
+            tabContentWrapper.querySelectorAll(".tab-content")
+                .forEach(panel => panel.classList.remove("active"));
+
+            // Activate selected tab
+            button.classList.add("active");
+            content.classList.add("active");
+
+        });
+
+        // Append elements
+        tabNavigation.appendChild(button);
+        tabContentWrapper.appendChild(content);
+
+    });
+
+    // Add to container
+    container.replaceChildren(tabNavigation, tabContentWrapper);
 }
 
-// Function to increase the counter
-function increaseCount() {
-  count++;
-  updateCount();
-}
 
-// Function to decrease the counter
-function decreaseCount() {
-  count--;
-  updateCount();
-}
+// ==================================
+// INITIALIZE YOUR TABS HERE
+// ==================================
 
-// Function to reset the counter
-function resetCount() {
-  count = 0;
-  updateCount();
-}
+const myTabData = [
+    {
+        title: "Home",
+        content: `
+            <h3>Home Tab</h3>
+            <p>Welcome to the home page!</p>
+        `
+    },
+    {
+        title: "About",
+        content: `
+            <h3>About Tab</h3>
+            <p>This is the about section.</p>
+        `
+    },
+    {
+        title: "Services",
+        content: `
+            <h3>Services Tab</h3>
+            <p>Here are our services.</p>
+        `
+    },
+    {
+        title: "Contact",
+        content: `
+            <h3>Contact Tab</h3>
+            <p>Get in touch with us.</p>
+        `
+    }
+];
 
-// Function to save the counter
-function saveCount() {
-  localStorage.setItem("count", count);
-}
-
-// Function to load the counter
-function loadCount() {
-  let saved = localStorage.getItem("count");
-  if (saved !== null) {
-    count = Number(saved);
-  }
-  updateCount();
-}
+// Initialize component
+createTabs("myTabs", myTabData);
