@@ -29,7 +29,7 @@
         {
             "id": "insight",
             "title": "Insight",
-            "content": '<h2>Insight</h2><p>A strong company insight turns raw data into a clear "why".</p>'
+            "content": "<h2>Insight</h2><p>A strong company insight turns raw data into a clear <strong>why</strong>.</p>"
         } 
     ]
 }
