@@ -31,10 +31,5 @@
             "title": "Insight",
             "content": "<h2>Insight</h2><p>A strong company insight turns raw data into a clear <strong>why</strong>.</p>"
         },
-        {
-            "id": "career",
-            "title": "Career",
-            "content": "<h2>Career</h2><p>A great company career system brings company and its success to tne top.</p>"
-        }
     ]
 }
