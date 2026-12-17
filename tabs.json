@@ -35,6 +35,11 @@
             "id": "career",
             "title": "Career",
             "content": "<h2>Career</h2><p>A strong company career turns into a clear sucess.</p>"
-        }
+        },
+        {
+            "id": "info",
+            "title": "Info",
+            "content": "<h2>Info</h2><p>delivering innovative solutions and exceptional customer service that help businesses thrive in a rapidly changing market.</p>"
+        },
     ]
 }
