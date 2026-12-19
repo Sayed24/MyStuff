@@ -40,6 +40,11 @@
             "id": "info",
             "title": "Info",
             "content": "<h2>Info</h2><p>delivering innovative solutions and exceptional customer service that help businesses thrive in a rapidly changing market.</p>"
+        },
+        {
+            "id": "login",
+            "title": "Login",
+            "content": "<h2>Login</h2><p>Employee Login</p>"
         }
     ]
 }
