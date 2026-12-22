@@ -42,9 +42,14 @@
             "content": "<h2>Info</h2><p>delivering innovative solutions and exceptional customer service that help businesses thrive in a rapidly changing market.</p>"
         },
         {
-            "id": "career",
-            "title": "Career",
-            "content": "<h2>Career</h2><p>A successful company can provide great careers.</p>"
+            "id": "provider",
+            "title": "Provider",
+            "content": "<h2>Provider</h2><p>Provider should be trust worthy.</p>"
+        },
+        {
+            "id": "employee",
+            "title": "Employee",
+            "content": "<h2>Employee</h2><p>Employees should be honest.</p>"
         }
     ]
 }
