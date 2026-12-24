@@ -55,6 +55,11 @@
             "id": "login",
             "title": "Login",
             "content": "<h2>Login</h2><p>Login to access your account.</p>"
+        },
+        {
+            "id": "register",
+            "title": "Register",
+            "content": "<h2>Register</h2><p>Register an account.</p>"
         }
     ]
 }
