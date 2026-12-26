@@ -62,6 +62,11 @@
             "content": "<h2>Register</h2><p>Register an account.</p>"
         },
         {
+            "id": "employee-login",
+            "title": "Employee Login",
+            "content": "<h2>Employee Login</h2><p>Employee login access account.</p>"
+        },
+        {
             "id": "api",
             "title": "API",
             "content": "<h2>API</h2><p>An API (Application Programming Interface) is a set of rules and contracts that lets two software programs talk to each other—sending requests and getting back data or actions—without needing to know how each other's internal code works.</p>"
