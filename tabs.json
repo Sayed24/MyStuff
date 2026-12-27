@@ -70,6 +70,11 @@
             "id": "api",
             "title": "API",
             "content": "<h2>API</h2><p>An API (Application Programming Interface) is a set of rules and contracts that lets two software programs talk to each other—sending requests and getting back data or actions—without needing to know how each other's internal code works.</p>"
+        },
+        {
+            "id": "github",
+            "title": "GitHub",
+            "content": "<h2>GitHub</h2><p>GitHub is one of the de facto tools that engineers want to use, and because of that, we don't have long, expensive onboarding periods or productivity gaps.</p>"
         }
     ]
 }
