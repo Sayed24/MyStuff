@@ -75,6 +75,11 @@
             "id": "github",
             "title": "GitHub",
             "content": "<h2>GitHub</h2><p>GitHub is one of the de facto tools that engineers want to use, and because of that, we don't have long, expensive onboarding periods or productivity gaps.</p>"
+        },
+        {
+            "id": "linkedin",
+            "title": "LinkedIn",
+            "content": "<h2>LinkedIn</h2><p>LinkedIn is an American business and employment-oriented social networking service owned by Microsoft.</p>"
         }
     ]
 }
