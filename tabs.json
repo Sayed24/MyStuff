@@ -80,6 +80,11 @@
             "id": "linkedin",
             "title": "LinkedIn",
             "content": "<h2>LinkedIn</h2><p>LinkedIn is an American business and employment-oriented social networking service owned by Microsoft.</p>"
+        },
+        {
+            "id": "chatgpt",
+            "title": "ChatGPT",
+            "content": "<h2>ChatGPT</h2><p>Use ChatGPT to answer questions, write, create images, complete work, and code—all in one place.</p>"
         }
     ]
 }
