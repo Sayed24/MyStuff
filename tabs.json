@@ -85,6 +85,11 @@
             "id": "chatgpt",
             "title": "ChatGPT",
             "content": "<h2>ChatGPT</h2><p>Use ChatGPT to answer questions, write, create images, complete work, and code—all in one place.</p>"
+        },
+        {
+            "id": "repository",
+            "title": "Repository",
+            "content": "<h2>Repository</h2><p>Access all the repository here</p>"
         }
     ]
 }
