@@ -90,6 +90,11 @@
             "id": "repository",
             "title": "Repository",
             "content": "<h2>Repository</h2><p>Access all the repository here</p>"
+        },
+        {
+            "id": "dashboard",
+            "title": "Dashboard",
+            "content": "<h2>Dashboard</h2><p>Dashboard content access here</p>"
         }
     ]
 }
